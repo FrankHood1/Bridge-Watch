@@ -8,12 +8,12 @@
     "frontend"
   ],
   "scripts": {
-    "dev": "npm run dev --workspaces --if-present",
-    "dev:backend": "npm run dev --workspace=backend",
-    "dev:frontend": "npm run dev --workspace=frontend",
-    "build": "npm run build --workspaces --if-present",
-    "build:backend": "npm run build --workspace=backend",
-    "build:frontend": "npm run build --workspace=frontend",
+    "dev": "node init && npm run dev --workspaces --if-present",
+    "dev:backend": "node init && npm run dev --workspace=backend",
+    "dev:frontend": "node init && npm run dev --workspace=frontend",
+    "build": "node init && npm run build --workspaces --if-present",
+    "build:backend": "node init && npm run build --workspace=backend",
+    "build:frontend": "node init && npm run build --workspace=frontend",
     "test": "npm run test --workspaces --if-present",
     "test:backend": "npm run test --workspace=backend",
     "test:load": "k6 run load-tests/scenarios/api-load.js -e PROFILE=smoke -e BASE_URL=http://127.0.0.1:3001",
