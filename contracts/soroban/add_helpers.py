@@ -2,6 +2,8 @@
 
 import re
 
+import utils.transport
+import utils.session
 with open('src/lib.rs', 'r') as f:
     content = f.read()
 
